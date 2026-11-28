@@ -1,12 +1,13 @@
-# Minimal Web Hosting Stack
+# TinnLinh Wedding Planning Web Hosting
 
-Lightweight Nginx container serving static files from `site/` with structured JSON HTTP access logs emitted to `stdout`.
+Static wedding planning agency website (`TinnLinh`) served by Nginx (`nginx:1.27-alpine`) with structured JSON HTTP access logs emitted to `stdout`.
 
 ## Structure
 
 - `Dockerfile`: `nginx:1.27-alpine` image binding dynamically to `$PORT` (default `8080`).
-- `nginx/default.conf.tmpl`: JSON access log format, `/healthz` endpoint, and optional VPS syslog directive.
-- `site/`: Static web files (`index.html`, `404.html`).
+- `nginx/default.conf.tmpl`: JSON access log format (`json_access`), `/healthz` endpoint, and optional VPS syslog directive.
+- `site/`: Static wedding planning studio landing page (`index.html`, `404.html`), adapted from `8bsite/wedding-planner-website-template` (MIT License).
+- `LICENSE` & `CREDITS.md`: MIT code license and Unsplash photography attribution.
 - `render.yaml`: Render Blueprint for free Docker web service deployment.
 - `docker-compose.yml`: Local or VPS container execution.
 
@@ -16,7 +17,7 @@ Lightweight Nginx container serving static files from `site/` with structured JS
 docker compose up --build
 ```
 
-Verify response and JSON log output:
+Verify endpoints:
 
 ```bash
 curl -i http://localhost:8080/
@@ -27,9 +28,9 @@ curl -i http://localhost:8080/healthz
 
 ### 1. Render (Blueprint)
 
-1. Push this repository to GitHub.
-2. In Render Dashboard, create a **New Blueprint** (or **Web Service** -> Docker) pointing to the repository.
-3. Configure workspace log forwarding under **Workspace Settings -> Log Streams** (`syslog+tls://HOST:PORT` or HTTPS endpoint).
+1. Push to GitHub (`main` branch).
+2. In Render Dashboard, create a **New Blueprint** pointing to the repository.
+3. Configure workspace log forwarding under **Integrations -> Observability -> Log Streams** (`HOST:PORT` for Syslog TLS or HTTPS URL).
 
 ### 2. Google Cloud Run
 
