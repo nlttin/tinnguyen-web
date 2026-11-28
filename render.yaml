@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: tinnguyen-web
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    envVars:
+      - key: PORT
+        value: 10000

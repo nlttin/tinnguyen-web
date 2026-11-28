@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tin Nguyen | Cloud & DevOps Engineering</title>
+  <meta name="description" content="Personal notes and architecture overview for cloud infrastructure, Kubernetes, CI/CD, and observability.">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 56px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 32px;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: var(--accent);
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tin Nguyen</h1>
+    <p class="subtitle">DevOps &amp; Site Reliability Engineer — Cloud Infrastructure, Kubernetes, CI/CD, Observability</p>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Infrastructure as Code</h2>
+        <p>Modular Terraform deployments across GCP, AWS, and Azure with remote state management and strict IAM boundaries.</p>
+      </article>
+      <article class="card">
+        <h2>Containers &amp; GitOps</h2>
+        <p>Production Kubernetes (GKE, EKS, k3s), ArgoCD declarative sync, multi-stage Docker builds, and zero-downtime rollouts.</p>
+      </article>
+      <article class="card">
+        <h2>Edge &amp; Observability</h2>
+        <p>Nginx reverse proxying, TLS hardening, Prometheus/Grafana metrics, and structured JSON access log streaming.</p>
+      </article>
+    </section>
+
+    <footer>
+      <p>GitHub: <a href="https://github.com/nlttin" rel="noopener noreferrer">github.com/nlttin</a></p>
+    </footer>
+  </main>
+</body>
+</html>
